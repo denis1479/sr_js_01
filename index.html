@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Самостійна робота №1</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Алєксєєв Д. І.</h1>
+        <p>АнД-31</p>
+        <p>Варіант: 2</p>
+    </header>
+
+    <section class="task">
+        <h2>Завдання</h2>
+        <p><strong>2. Каталог газет в який входять друковані та електронні видання</strong></p>
+        <ol>
+            <li>Зчитати інформацію з JSON (хмарне сховище)</li>
+            <li>Створити базовий клас для роботи з даними</li>
+            <li>Вивести інформацію поділивши на групи</li>
+        </ol>
+    </section>
+
+    <section id="catalog">
+        <h2>Каталог газет</h2>
+        <div id="loading">Завантаження з jsonbin.io...</div>
+        <div id="error" style="color:red; display:none;"></div>
+
+        <article>
+            <div class="group">
+                <h3>Друковані видання</h3>
+                <ul id="printed"></ul>
+            </div>
+
+            <div class="group">
+                <h3>Електронні видання</h3>
+                <ul id="electronic"></ul>
+            </div>
+            <div class="group">
+                <h3>Міжнародні видання</h3>
+            <ul id="international"></ul>
+            </div>
+        </article>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
